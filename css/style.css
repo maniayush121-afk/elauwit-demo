@@ -1,0 +1,1022 @@
+/* ********* font css is Start************/
+
+@font-face {
+  font-family: "Gotham";
+  src:
+    url("../fonts/transfonter.org-20260202-105935/Gotham-Bold.woff2")
+      format("woff2"),
+    url("../fonts/transfonter.org-20260202-105935/Gotham-Bold.woff")
+      format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src:
+    url("../fonts/transfonter.org-20260202-105935/Gotham-Book.woff2")
+      format("woff2"),
+    url("../fonts/transfonter.org-20260202-105935/Gotham-Book.woff")
+      format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src:
+    url("../fonts/transfonter.org-20260202-105935/Gotham-BoldItalic.woff2")
+      format("woff2"),
+    url("../fonts/transfonter.org-20260202-105935/Gotham-BoldItalic.woff")
+      format("woff");
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src:
+    url("../fonts/transfonter.org-20260202-105935/Gotham-BookItalic.woff2")
+      format("woff2"),
+    url("../fonts/transfonter.org-20260202-105935/Gotham-BookItalic.woff")
+      format("woff");
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src:
+    url("../fonts/transfonter.org-20260202-105935/Gotham-MediumItalic.woff2")
+      format("woff2"),
+    url("../fonts/transfonter.org-20260202-105935/Gotham-MediumItalic.woff")
+      format("woff");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src:
+    url("../fonts/transfonter.org-20260202-105935/Gotham-LightItalic.woff2")
+      format("woff2"),
+    url("../fonts/transfonter.org-20260202-105935/Gotham-LightItalic.woff")
+      format("woff");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gotham";
+  src:
+    url("../fonts/transfonter.org-20260202-105935/Gotham-Light.woff2")
+      format("woff2"),
+    url("../fonts/transfonter.org-20260202-105935/Gotham-Light.woff")
+      format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gotham Cond";
+  src:
+    url("../fonts/transfonter.org-20260202-105935/GothamCond-Medium.woff2")
+      format("woff2"),
+    url("../fonts/transfonter.org-20260202-105935/GothamCond-Medium.woff")
+      format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gotham Cond";
+  src:
+    url("../fonts/transfonter.org-20260202-105935/GothamCond-MediumItalic.woff2")
+      format("woff2"),
+    url("../fonts/transfonter.org-20260202-105935/GothamCond-MediumItalic.woff")
+      format("woff");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gotham Cond";
+  src:
+    url("../fonts/transfonter.org-20260202-105935/GothamCond-LightItalic.woff2")
+      format("woff2"),
+    url("../fonts/transfonter.org-20260202-105935/GothamCond-LightItalic.woff")
+      format("woff");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gotham Cond";
+  src:
+    url("../fonts/transfonter.org-20260202-105935/GothamCond-Light.woff2")
+      format("woff2"),
+    url("../fonts/transfonter.org-20260202-105935/GothamCond-Light.woff")
+      format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ********* font css is end************/
+
+/********************** css **********************/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  scroll-behavior: smooth;
+  text-decoration: none;
+}
+
+body {
+  font-family: "gotham";
+}
+
+.container {
+  margin: 0 auto;
+  padding: 0 20px;
+  width: 100%;
+  max-width: 1380px;
+}
+
+/********************** Reset CSS **********************/
+
+/********************** Typography  Css Is start **********************/
+
+img {
+  width: 100%;
+  vertical-align: middle;
+}
+
+a {
+  font-family: "Gotham";
+  font-weight: 700;
+  font-size: 18px;
+}
+
+h1 {
+  vertical-align: middle;
+  color: #fff;
+  font-size: 72px;
+  line-height: 55px;
+  font-weight: 400;
+}
+
+h2 {
+  vertical-align: middle;
+  font-size: 50.4px;
+  line-height: 55px;
+  font-weight: 400;
+}
+
+h3 {
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 50px;
+}
+
+h4 {
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 37px;
+  vertical-align: middle;
+}
+
+h5 {
+  font-size: 20.3px;
+  font-style: normal;
+  line-height: 30.38px;
+  vertical-align: middle;
+  font-weight: 400;
+}
+
+p {
+  font-size: 18px;
+  line-height: 30.38px;
+  vertical-align: middle;
+}
+
+.flex_row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.reverse_flex {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row-reverse;
+}
+
+img.img_one {
+  width: unset;
+}
+
+img.img_two {
+  width: unset;
+}
+
+.bg-img {
+  position: relative;
+}
+
+.bg-img video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  object-fit: cover;
+}
+
+span {
+  vertical-align: middle;
+}
+
+.btn {
+  display: inline-block;
+}
+
+/********************** Typography Css Is End **********************/
+
+/********************** Header css Is Start **********************/
+
+header {
+  padding: 52px 0;
+  background: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, 0) 100%);
+}
+
+header .logo {
+  max-width: 230px;
+}
+
+header .logo a {
+  position: unset;
+}
+
+header a {
+  color: #fff;
+  font-size: 16px;
+  position: relative;
+}
+
+header li {
+  display: inline-block;
+  padding-right: 30px;
+}
+
+header li:last-child {
+  padding-right: 0;
+}
+
+header .contect li a img {
+  width: unset;
+}
+
+header .flex_row {
+  align-items: center;
+}
+
+header button.start {
+  display: none;
+}
+
+header .contect {
+  width: 324px;
+  padding-left: 22px;
+  margin-left: 32px;
+}
+
+header .contect li {
+  padding-right: 18px;
+}
+
+header .contect li span {
+  margin-right: 5px;
+  vertical-align: bottom;
+}
+
+header .contect li:last-child {
+  padding-right: 0;
+}
+
+header .contect a {
+  font-size: 14px;
+}
+
+header nav {
+  width: calc(75% - 351px);
+  margin-left: 100px;
+}
+
+header a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  background-color: rgba(166, 166, 166, 0.4);
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -0.25em;
+  height: 2px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+header a:hover::after {
+  width: 100%;
+}
+
+/********************** Header css Is End **********************/
+
+/********************** Banner css Is End **********************/
+
+.banner_section {
+  padding: 390px 0 390px;
+  text-align: center;
+}
+
+.banner_section::before {
+  position: absolute;
+  width: 100%;
+  content: "";
+  height: 100%;
+  background-image: url(../images/Frame\ 1.png);
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-size: contain;
+  top: 20px;
+  left: 0;
+  z-index: -1;
+}
+
+/********************** Banner css Is End **********************/
+
+/********************** Section Two css Is start **********************/
+
+section.section_two {
+  padding: 100px 0;
+  text-align: center;
+}
+
+section.section_two h3 {
+  color: rgba(0, 54, 97, 1);
+  margin-bottom: 20px;
+}
+
+/********************** Section Two Is End **********************/
+
+/********************** Section Three Is Start **********************/
+
+.section_three {
+  text-align: center;
+  background-image: url(../images/Container4.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  padding-top: 200px;
+}
+
+.section_three h2 {
+  margin: 0 auto 20px;
+  max-width: 671px;
+  color: #003661;
+}
+
+.section_three h2 span {
+  color: #32aec4;
+  font-style: italic;
+  line-height: 50px;
+}
+
+.section_three h4 {
+  margin: 0 auto 20px;
+  max-width: 607px;
+  text-align: center;
+  color: #003661;
+}
+
+.section_three .btn {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section_three .hero_img {
+  border-radius: 43px 43px 0 0;
+  border: 1.5px solid rgba(0, 54, 97, 1);
+  padding: 258px 50px 0;
+}
+
+.section_three .btn a {
+  border-radius: 100px;
+  background: #32aec4;
+  display: inline-block;
+  color: #fff;
+  padding: 18px 30px 18px 30px;
+}
+
+.section_three .btn a:hover {
+  background: #000;
+  transition: all 0.3s ease-in-out;
+}
+
+/********************** Section Three Is End **********************/
+
+/********************** Section four Is Start **********************/
+
+.section_four {
+  padding: 120px 0 60px;
+}
+
+.section_four h4 {
+  text-align: center;
+  margin-bottom: 110px;
+  max-width: 1271px;
+  color: #003661;
+}
+
+.section_four .left_side_img {
+  width: 50%;
+}
+
+.section_four .flex_row {
+  align-items: center;
+}
+
+.section_four .right_side_content {
+  width: 50%;
+  padding-left: 40px;
+}
+
+.section_four .right_side_content h5 {
+  color: rgba(255, 64, 0, 1);
+  margin-bottom: 10px;
+}
+
+.section_four .right_side_content span {
+  color: #32aec4;
+}
+
+.section_four .right_side_content h2 {
+  margin-bottom: 30px;
+  color: #003661;
+}
+
+.section_four .right_side_content p {
+  margin-bottom: 30px;
+}
+
+.section_four .right_side_content .btn a {
+  border-radius: 100px;
+  background: #32aec4;
+  display: inline-block;
+  color: #fff;
+  padding: 18px 30px 18px 30px;
+}
+
+.section_four .right_side_content .btn a:hover {
+  background: #000;
+  transition: all 0.3s ease-in-out;
+}
+
+/********************** Section four Is End **********************/
+
+/********************** Section five Is Start **********************/
+
+.section_five {
+  padding: 120px 0 60px;
+}
+
+.section_five h4 {
+  text-align: center;
+  margin-bottom: 110px;
+  max-width: 1271px;
+  color: #003661;
+}
+
+.section_five .left_side_img {
+  width: 50%;
+}
+
+.section_five .flex_row {
+  align-items: center;
+}
+
+.section_five .right_side_content {
+  width: 50%;
+  padding-right: 40px;
+}
+
+.section_five .right_side_content h5 {
+  color: rgba(255, 64, 0, 1);
+  margin-bottom: 10px;
+}
+
+.section_five .right_side_content span {
+  color: #32aec4;
+  font-style: italic;
+}
+
+.section_five .right_side_content h2 {
+  margin-bottom: 30px;
+  color: #003661;
+}
+
+.section_five .right_side_content p {
+  margin-bottom: 30px;
+}
+
+.section_five .right_side_content .btn a {
+  border-radius: 100px;
+  background: #32aec4;
+  display: inline-block;
+  color: #fff;
+  padding: 18px 30px 18px 30px;
+}
+
+.section_five .right_side_content .btn a:hover {
+  background: #000;
+  transition: all 0.3s ease-in-out;
+}
+
+/********************** Section five Is End **********************/
+
+/********************** Section six Is Start **********************/
+
+.section_six {
+  padding: 120px 0 60px;
+}
+
+.section_six h4 {
+  text-align: center;
+  margin-bottom: 110px;
+  max-width: 1271px;
+  color: #003661;
+}
+
+.section_six .left_side_img {
+  width: 49%;
+}
+
+.section_six .flex_row {
+  align-items: center;
+}
+
+.section_six .right_side_content {
+  width: 50%;
+  padding-left: 40px;
+}
+
+.section_six .right_side_content h5 {
+  color: rgba(255, 64, 0, 1);
+  margin-bottom: 10px;
+}
+
+.section_six .right_side_content span {
+  color: #32aec4;
+  font-style: italic;
+}
+
+.section_six .right_side_content h2 {
+  margin-bottom: 30px;
+  color: #003661;
+}
+
+.section_six .right_side_content p {
+  margin-bottom: 30px;
+}
+
+.section_six .right_side_content .btn a {
+  border-radius: 100px;
+  background: #32aec4;
+  display: inline-block;
+  color: #fff;
+  padding: 18px 30px 18px 30px;
+}
+
+.section_six .right_side_content .btn a:hover {
+  background: #000;
+  transition: all 0.3s ease-in-out;
+}
+
+/********************** Section six Is End **********************/
+
+/********************** Section seven Is Start **********************/
+
+.Section_Seven {
+  background-image: url(../images/Container4\ \(1\).png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  padding: 100px 0;
+}
+
+.Section_Seven span {
+  color: #32aec4;
+  font-style: italic;
+}
+
+.Section_Seven p {
+  margin-bottom: 30px;
+  color: #003661;
+}
+
+.Section_Seven p:last-child {
+  margin-bottom: 0px;
+}
+
+.Section_Seven .left_side_content {
+  width: calc(50% + 118px);
+  padding-right: 118px;
+}
+
+.Section_Seven .left_side_content h2 {
+  color: #003661;
+  margin-bottom: 20px;
+}
+
+.Section_Seven .right_side_form {
+  max-width: 552px;
+  width: 50%;
+}
+
+.Section_Seven .right_side_form .group_one {
+  margin-bottom: 20px;
+}
+
+.Section_Seven .right_side_form form input {
+  border-radius: 3px;
+  border: 1px solid #32aec4;
+  background: #fff;
+  width: 100%;
+  padding: 17px 20px;
+}
+
+.Section_Seven .right_side_form form textarea {
+  border-radius: 3px;
+  border: 1px solid #32aec4;
+  background: #fff;
+  padding: 20px;
+  width: 100%;
+  max-width: 552px;
+}
+
+.Section_Seven .right_side_form form button {
+  padding: 18px 0 19px 0;
+  color: #fff;
+  border: none;
+  border-radius: 100px;
+  background: #32aec4;
+  font-size: 18px;
+  font-family: Gotham;
+  font-weight: 500;
+  width: 100%;
+}
+
+.Section_Seven .flex_row {
+  align-items: center;
+}
+
+/********************** Section seven Is End **********************/
+
+/********************** Footer Is Start **********************/
+
+footer {
+  background: #003661;
+  padding: 80px 0;
+}
+
+footer img {
+  width: unset;
+}
+
+footer .img_two {
+  margin-right: 20px;
+}
+
+footer .logo_two {
+  margin-top: 30px;
+}
+
+footer p {
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+footer li a {
+  margin-bottom: 5px;
+  line-height: 30px;
+  color: rgba(255, 255, 255, 0.5);
+  font-family: "Open Sans";
+  font-weight: 400;
+}
+
+footer .one {
+  padding-right: 100px;
+}
+
+footer .two {
+  padding-right: 120px;
+}
+
+footer .three {
+  padding-right: 130px;
+}
+
+footer .four {
+  padding-right: 130px;
+}
+
+/********************** Footer Is End **********************/
+
+/********************** footer outer css Is start **********************/
+.outer_section {
+  background: #043156;
+  padding: 43px 0;
+  color: #fff;
+  font-weight: 400;
+  line-height: 16.56px;
+}
+
+.outer_section h5 {
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.6;
+}
+
+/********************** footer outer css Is End **********************/
+
+/********************** responsive css Is End **********************/
+
+@media (max-width: 1384px) {
+  header nav {
+    width: calc(75% - 270px);
+    margin-left: unset;
+  }
+
+  header .flex_row {
+    justify-content: space-between;
+  }
+
+  header .contect {
+    padding-left: unset;
+    margin-left: unset;
+  }
+
+  .Section_Seven .left_side_content {
+    width: calc(50% - 0px);
+    padding-right: 30px;
+}
+
+footer .one {
+  padding-right: unset;
+}
+
+footer .two {
+  padding-right: unset;
+}
+
+footer .flex_row{
+ justify-content: space-between;
+}
+
+footer .three {
+  padding-right: unset;
+}
+
+footer .four {
+  padding-right: unset;
+}
+
+}
+
+@media (max-width: 1275px) {
+  header {
+    position: relative;
+  }
+
+  header button.start {
+    display: block;
+    right: 10px;
+    font-size: 50px;
+    background-color: rgba(31, 58, 81, 0.9);
+    width: 60px;
+    border: none;
+  }
+
+  header nav li {
+    margin-right: unset;
+    padding: 15px 46px;
+    border-bottom: 2px solid white;
+  }
+
+  header nav {
+    background-color: #2a455b;
+    position: absolute;
+    right: 0;
+    text-align: left;
+    top: 110px;
+    width: 100%;
+    z-index: 3;
+    display: none;
+  }
+
+  header nav li {
+    display: block;
+  }
+
+ h2{
+  font-size: 30px;
+  line-height: unset; 
+ }
+
+.banner_section {
+    padding: 100px 0 100px;
+    text-align: center;
+}
+
+ .section_three {
+  padding-top: 100px;
+}
+
+section.section_two {
+    padding: 50px 0;
+}
+
+.section_six {
+    padding: 50px 0 60px;
+}
+
+}
+
+@media (max-width: 1024px) {
+
+h1{
+ line-height: unset;
+ font-size: 50px;
+}
+
+h2{
+    line-height: unset;
+}
+
+h3{
+  line-height: unset; 
+}
+
+ h4{
+  line-height: unset; 
+}
+
+ h5{
+  line-height: unset; 
+}
+
+p{
+  line-height: normal;
+}
+
+ span{
+  line-height: unset;
+ }
+}
+
+@media (max-width: 884px) {
+    
+footer .flex_row {
+  display: grid;
+  grid-template-columns: 0.3fr 0.3fr;
+}
+
+footer .flex_row {
+  justify-content:space-around ;
+}
+
+footer .three {
+  margin-top: 50px;
+}
+
+footer .four {
+  margin-top: 50px;
+}
+
+footer .five {
+  margin-top: 50px;
+}
+
+}
+
+@media (max-width: 767px) {
+
+p{
+ font-size: 14px; 
+}
+
+h4{
+  font-size: 12px;
+}
+
+.section_four {
+  padding: 50px 0 60px;
+}
+
+.Section_Seven .flex_row {
+  align-items: center;
+  flex-direction: column;
+}
+
+.Section_Seven .left_side_content {
+  width: 100%;
+  padding-right:0px;
+  margin-bottom: 50px;
+}
+
+.Section_Seven .right_side_form form textarea {
+  width: 100%;
+  max-width:unset;
+}
+
+.Section_Seven .right_side_form {
+  max-width:unset;
+  width: 100%;
+}
+
+.Section_Seven {
+  background-size: cover;
+}
+
+.section_five .reverse_flex {
+  flex-direction: column;
+}
+
+.section_five .left_side_img {
+  width: 100%;
+}
+
+.section_five .right_side_content {
+  width: 100%;
+  margin-top: 50px;
+  padding-right: 0px;
+}
+
+.section_six .flex_row {
+  flex-direction: column;
+}
+
+.section_six .left_side_img {
+    width: 100%;
+}
+
+.section_six .right_side_content {
+  width: 100%;
+  padding-left: 0px;
+  margin-top: 50px;
+}
+
+.section_four .flex_row {
+  flex-direction: column;
+}
+
+.section_four .left_side_img {
+    width: 100%;
+}
+
+.section_four .right_side_content {
+  width: 100%;
+  padding-left: 0px;
+  margin-top: 50px;
+}
+
+.section_five {
+  padding: 40px 0 60px;
+}
+
+footer .flex_row {
+  grid-template-columns: 1fr 0.5fr;
+}
+
+.section_four h4 {
+  margin-bottom: 20px;
+}
+
+.section_three .hero_img {
+  padding: 100px 50px 0;
+}
+
+}
+/********************** responsive css Is End **********************/
