@@ -1,0 +1,408 @@
+a {
+  font-weight: unset;
+  font-size: unset;
+}
+
+.bg-img {
+  background-image: url(../images/elau_vid\ 1.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+span {
+  color: #32aec4;
+  font-style: italic;
+  vertical-align: unset;
+}
+
+/********************** Banner css Is start**********************/
+section.banner-section {
+  padding: 70px 0 190px;
+  text-align: center;
+}
+
+section.banner-section h3 a {
+  font-size: 27px;
+  font-weight: 400;
+  line-height: 50px;
+  color: rgba(255, 64, 0, 1);
+}
+
+h1 {
+  font-weight: 300;
+}
+
+/********************** Banner css Is End **********************/
+
+/********************** Section two css Is start **********************/
+
+.section_two h5 a {
+  color: #ff4000;
+}
+
+.section_two h2 {
+  color: #003661;
+}
+
+/********************** Section two css Is End **********************/
+
+/********************** Section three css Is Start**********************/
+
+.section-three {
+  padding: 120px 0;
+}
+
+.section-three .left_side_img {
+  width: 40%;
+}
+
+.section-three .right_side_content {
+  width: 60%;
+  padding-left: 80px;
+}
+
+.section-three .right_side_content p {
+  padding: 20px 0 30px;
+  color: #003661;
+}
+
+.section-three .right_side_content h2 {
+  color: #003661;
+}
+
+.section-three .right_side_content .btn a {
+  padding: 18px 48px 18px;
+  background-color: rgba(50, 174, 196, 1);
+  color: #fff;
+  border-radius: 100px;
+  font-weight: 500;
+  font-size: 18px;
+  display: block;
+}
+
+.section-three .flex_row {
+  align-items: center;
+}
+
+/********************** Section three css Is End **********************/
+
+/********************** Section four css Is Start **********************/
+
+.section-four {
+  padding: 120px 0;
+}
+
+.section-four h2 {
+  color: #003661;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-four .box_one {
+  border-radius: 30px;
+  background: rgba(0, 54, 97, 0.08);
+  padding: 30px 46px;
+  margin-bottom: 185px;
+}
+
+.section-four .left_side_content .box_two {
+  border-radius: 30px;
+  background: rgba(0, 54, 97, 0.08);
+  padding: 33px 46px 29px;
+  margin-bottom: 150px;
+}
+
+.section-four .right_side_content .box_two {
+  border-radius: 30px;
+  background: rgba(0, 54, 97, 0.08);
+  padding: 33px 40px 29px;
+  margin-bottom: 70px;
+}
+
+.section-four .flex_row {
+  align-items: center;
+}
+
+.section-four .box_three {
+  border-radius: 30px;
+  background: rgba(0, 54, 97, 0.08);
+  padding: 33px 46px 29px 40px;
+}
+
+.section-four .box_four {
+  border-radius: 30px;
+  background: rgba(0, 54, 97, 0.08);
+  padding: 37px 40px;
+}
+
+.section-four .left_side_content {
+  width: 566px;
+  margin-right: 80px;
+}
+
+.section-four .right_side_content {
+  width: 566px;
+  margin-left: 80px;
+}
+
+.section-four span {
+  color: #003661;
+  font-style: unset;
+}
+
+/********************** Section four css Is End **********************/
+
+/********************** Section five css Is Start **********************/
+
+.section_five {
+  text-align: center;
+}
+
+.section_five h5 {
+  color: #ff4000;
+}
+
+.section_five h2 {
+  margin: 13px 230px 20px;
+}
+
+.section_five .succed {
+  margin: 0 112px 39px;
+}
+
+.section_five h2 span {
+  color: #32aec4;
+  font-style: italic;
+}
+
+.section_five .flex_row p {
+  color: #32aec4;
+}
+
+.section_five .flex_row img {
+  width: unset;
+}
+
+.section_five .block_one {
+  width: 230px;
+}
+
+.section_five .space_one {
+  width: 240px;
+  margin-right: 106px;
+}
+
+.section_five .space_two {
+  width: 230px;
+  margin-right: 66px;
+}
+
+.section_five .flex_row {
+  align-items: unset;
+  justify-content: unset;
+  gap: 34px;
+}
+
+/********************** Section five css Is End **********************/
+
+/********************** form Section css Is start **********************/
+
+.form_section {
+  background-image: url(../images/Group\ 75.png);
+}
+
+/* Responsive Styles */
+
+@media (max-width: 1284px) {
+
+.section_five .space_one {
+    margin-right: 0px;
+}
+
+.section-four {
+    padding: 50px 0;
+}
+
+.section-four .left_side_content {
+    width: 100%;
+    margin-right: unset;
+}
+
+
+.section-four .right_side_content {
+    width: 100%;
+    margin-left: unset;
+}
+
+.section-four .left_side_content .box_one {
+    margin-bottom: 50px;
+}
+
+.section-four .left_side_content .box_two {
+    margin-bottom: 50px;
+}
+
+.section-four .right_side_content .box_one {
+    margin-bottom: 50px;
+}
+
+.section-four .right_side_content .box_two {
+    margin-bottom: unset;
+}
+
+}
+@media (max-width: 1024px) {
+.section_four .flex_row, .section_five .flex_row, .section_six .flex_row {
+ flex-direction: unset;
+}
+
+.section_five .space_one {
+    margin-right: 0px;
+}
+
+.section_five .space_two {
+    margin-right: 0px;
+}
+
+.section_five h2 {
+    margin: 0 0 20PX;
+}
+
+
+.section-three .left_side_img {
+    width: 100%;
+}
+
+.section-three .right_side_content {
+    width: 100%;
+    padding-left: 0px;
+    margin-top: 30px;
+}
+
+.section-three {
+    padding: 50px 0;
+}
+
+}
+
+@media (max-width: 768px) {
+  .section-three .left_side_img {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  .section-three .right_side_content {
+    width: 100%;
+    padding-left: 0;
+  }
+  .section-four .left_side_content,
+  .section-four .right_side_content {
+    width: 100%;
+    margin: 0;
+  }
+
+  .section_five h2 {
+    margin: 13px 50px 20px;
+  }
+
+  .section_five .succed {
+    margin: 0 20px 39px;
+}
+
+  .section_five .flex_row {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .section_five .space_one,
+  .section_five .space_two,
+  .section_five .block_one {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  footer .flex_row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  footer .one,
+  footer .two,
+  footer .three,
+  footer .four,
+  footer .five {
+    margin-bottom: 20px;
+  }
+
+  .section_five .flex_row h3 {
+    line-height: 50px;
+}
+}
+
+/* Mobile Styles */
+@media (max-width: 480px) {
+  section.banner-section {
+    padding: 50px 0 100px;
+  }
+
+  section.banner-section h3 a {
+    font-size: 20px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .section_two h2 {
+    font-size: 24px;
+  }
+
+  .section-three {
+    padding: 60px 0;
+  }
+
+  .section-three .right_side_content h2 {
+    font-size: 24px;
+  }
+
+  .section-three .right_side_content p {
+    font-size: 14px;
+  }
+
+  .section-four {
+    padding: 60px 0;
+  }
+
+  .section-four h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+
+  .section-four .box_one,
+  .section-four .box_two,
+  .section-four .box_three,
+  .section-four .box_four {
+    padding: 20px !important;
+    margin-bottom: 20px !important;
+  }
+
+  .section_five h2 {
+    margin: 13px 10px 20px;
+    font-size: 28px;
+  }
+
+  .section_five .succed {
+    margin: 0 10px 39px;
+    font-size: 14px;
+  }
+
+  .section_five h2 span {
+    font-size: 28px;
+  }
+
+  footer .logo_two img {
+    width: 13%;
+  }
+}
+
+/********************** form Section css Is End **********************/
